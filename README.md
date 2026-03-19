@@ -72,7 +72,7 @@ A few important limitations:
 ├── plots/                Generated plot output
 ├── README.md
 └── requirements.txt
-```
+```  
 
 ## Setup
 
@@ -111,6 +111,18 @@ The experiments produce 5 plots:
 3. **MC vs analytical** -- Compares the first-order analytical formula to full Monte Carlo simulation.
 4. **Convergence to BS** -- Log-scale plot confirming the correction decays as `1/c_m^2`.
 5. **MC implied vol** -- Monte Carlo-derived implied vols vs the analytical approximation.
+
+### Plot Gallery
+
+![Implied Vol Frown](plots/implied_vol_frown.png)
+
+![Price Correction vs Strike](plots/price_correction.png)
+
+![MC vs Analytical](plots/mc_vs_analytical.png)
+
+![Convergence to BS](plots/convergence_to_bs.png)
+
+![MC Implied Vol](plots/mc_implied_vol.png)
 
 ## References
 
